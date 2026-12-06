@@ -1211,7 +1211,7 @@
       "verifiedAt": "2026-12-06"
     }
   ],
-  "catalogUpdatedAt": "2026-12-06T04:01:39.713200+00:00",
+  "catalogUpdatedAt": "2026-12-06T13:41:20.059491+00:00",
   "news": [
     {
       "id": "e0593559f5547ee5",
@@ -1466,15 +1466,6 @@
       "source": "Nintendo US"
     },
     {
-      "id": "52a51ff851bf37ea",
-      "title": "Nintendo announces Black Friday offers to help spread joy this holiday season",
-      "date": "2026-11-12",
-      "url": "https://www.nintendo.com/us/whatsnew/nintendo-announces-black-friday-offers-to-help-spread-joy-this-holiday-season/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/nintendo-announces-black-friday-offers-to-help-spread-joy-this-holiday-season/1920x1080_Black_Friday_EN",
-      "category": "نينتندو",
-      "source": "Nintendo US"
-    },
-    {
       "id": "e7a01a7cff4238d2",
       "title": "Set off on a great adventure with the Straw Hat Crew in Fortnite Chapter 7: Treasure Hunters",
       "date": "2026-11-12",
@@ -1482,9 +1473,18 @@
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/set-off-on-a-great-adventure-with-the-straw-hat-crew-in-fortnite-chapter-7-treasure-hunters/zhTW_FNBR_43-00_MSEE_KeyArt_Nintendo_SwitchNews_1920x1080",
       "category": "نينتندو",
       "source": "Nintendo US"
+    },
+    {
+      "id": "45529746eace5fa3",
+      "title": "See what’s sprouting in Pikmin 4 – Nintendo Switch 2 Edition + Dandori Academy, available now!",
+      "date": "2026-11-12",
+      "url": "https://www.nintendo.com/us/whatsnew/see-whats-sprouting-in-pikmin-4-nintendo-switch-2-edition-dandori-academy-available-now/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/see-whats-sprouting-in-pikmin-4-nintendo-switch-2-edition-dandori-academy-available-now/1920x1080_1",
+      "category": "نينتندو",
+      "source": "Nintendo US"
     }
   ],
-  "newsUpdatedAt": "2026-12-06T04:01:39.788081+00:00",
+  "newsUpdatedAt": "2026-12-06T13:41:20.087315+00:00",
   "version": 1,
   "refreshErrors": [],
   "devices": [
