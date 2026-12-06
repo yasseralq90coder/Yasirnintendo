@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T22:22:46.312148+00:00",
+  "updatedAt": "2026-12-06T04:01:41.037517+00:00",
   "sources": [
     {
       "id": "Nintendo",
       "status": "ok",
-      "checkedAt": "2026-12-05T22:22:46.312148+00:00"
+      "checkedAt": "2026-12-06T04:01:41.037517+00:00"
     },
     {
       "id": "noon",
       "status": "unavailable",
-      "checkedAt": "2026-12-05T22:22:46.312148+00:00"
+      "checkedAt": "2026-12-06T04:01:41.037517+00:00"
     },
     {
       "id": "Amazon.sa",
       "status": "unavailable",
-      "checkedAt": "2026-12-05T22:22:46.312148+00:00"
+      "checkedAt": "2026-12-06T04:01:41.037517+00:00"
     }
   ],
   "offers": [
@@ -29,7 +29,7 @@
       "price": 4.99,
       "regular": 29.99,
       "endsAt": "2026-12-07T07:59:59Z",
-      "checkedAt": "2026-12-05T22:22:46.312148+00:00",
+      "checkedAt": "2026-12-06T04:01:41.037517+00:00",
       "url": "https://www.nintendo.com/us/store/products/dragons-dogma-dark-arisen-switch/",
       "cover": "",
       "genre": "أكشن",
@@ -50,7 +50,7 @@
       "price": 9.99,
       "regular": 29.99,
       "endsAt": "2026-12-07T07:59:59Z",
-      "checkedAt": "2026-12-05T22:22:46.312148+00:00",
+      "checkedAt": "2026-12-06T04:01:41.037517+00:00",
       "url": "https://www.nintendo.com/us/store/products/monster-hunter-stories-switch/",
       "cover": "",
       "genre": "أخرى",
@@ -71,7 +71,7 @@
       "price": 9.99,
       "regular": 39.99,
       "endsAt": "2026-12-07T07:59:59Z",
-      "checkedAt": "2026-12-05T22:22:46.312148+00:00",
+      "checkedAt": "2026-12-06T04:01:41.037517+00:00",
       "url": "https://www.nintendo.com/us/store/products/monster-hunter-stories-2-wings-of-ruin-switch/",
       "cover": "",
       "genre": "أكشن",
@@ -92,7 +92,7 @@
       "price": 14.99,
       "regular": 59.99,
       "endsAt": "2026-12-07T07:59:59Z",
-      "checkedAt": "2026-12-05T22:22:46.312148+00:00",
+      "checkedAt": "2026-12-06T04:01:41.037517+00:00",
       "url": "https://www.nintendo.com/us/store/products/monster-hunter-stories-collection-switch/",
       "cover": "",
       "genre": "أكشن",
@@ -113,7 +113,7 @@
       "price": 9.99,
       "regular": 19.99,
       "endsAt": "2026-12-07T07:59:59Z",
-      "checkedAt": "2026-12-05T22:22:46.312148+00:00",
+      "checkedAt": "2026-12-06T04:01:41.037517+00:00",
       "url": "https://www.nintendo.com/us/store/products/resident-evil-0-switch/",
       "cover": "",
       "genre": "أكشن",
@@ -134,7 +134,7 @@
       "price": 9.99,
       "regular": 19.99,
       "endsAt": "2026-12-07T07:59:59Z",
-      "checkedAt": "2026-12-05T22:22:46.312148+00:00",
+      "checkedAt": "2026-12-06T04:01:41.037517+00:00",
       "url": "https://www.nintendo.com/us/store/products/resident-evil-switch/",
       "cover": "",
       "genre": "أكشن",
@@ -155,7 +155,7 @@
       "price": 9.99,
       "regular": 19.99,
       "endsAt": "2026-12-07T07:59:59Z",
-      "checkedAt": "2026-12-05T22:22:46.312148+00:00",
+      "checkedAt": "2026-12-06T04:01:41.037517+00:00",
       "url": "https://www.nintendo.com/us/store/products/resident-evil-4-switch/",
       "cover": "",
       "genre": "أكشن",
@@ -176,7 +176,7 @@
       "price": 9.99,
       "regular": 19.99,
       "endsAt": "2026-12-07T07:59:59Z",
-      "checkedAt": "2026-12-05T22:22:46.312148+00:00",
+      "checkedAt": "2026-12-06T04:01:41.037517+00:00",
       "url": "https://www.nintendo.com/us/store/products/resident-evil-5-switch/",
       "cover": "",
       "genre": "أكشن",
@@ -197,7 +197,7 @@
       "price": 9.99,
       "regular": 19.99,
       "endsAt": "2026-12-07T07:59:59Z",
-      "checkedAt": "2026-12-05T22:22:46.312148+00:00",
+      "checkedAt": "2026-12-06T04:01:41.037517+00:00",
       "url": "https://www.nintendo.com/us/store/products/resident-evil-6-switch/",
       "cover": "",
       "genre": "أكشن",
@@ -218,7 +218,7 @@
       "price": 19.99,
       "regular": 59.99,
       "endsAt": "2026-12-07T07:59:59Z",
-      "checkedAt": "2026-12-05T22:22:46.312148+00:00",
+      "checkedAt": "2026-12-06T04:01:41.037517+00:00",
       "url": "https://www.nintendo.com/us/store/products/mega-man-battle-network-legacy-collection-switch/",
       "cover": "",
       "genre": "أكشن",
@@ -239,7 +239,7 @@
       "price": 9.99,
       "regular": 29.99,
       "endsAt": "2026-12-07T07:59:59Z",
-      "checkedAt": "2026-12-05T22:22:46.312148+00:00",
+      "checkedAt": "2026-12-06T04:01:41.037517+00:00",
       "url": "https://www.nintendo.com/us/store/products/mega-man-zero-zx-legacy-collection-switch/",
       "cover": "",
       "genre": "أكشن",
@@ -260,7 +260,7 @@
       "price": 7.99,
       "regular": 19.99,
       "endsAt": "2026-12-07T07:59:59Z",
-      "checkedAt": "2026-12-05T22:22:46.312148+00:00",
+      "checkedAt": "2026-12-06T04:01:41.037517+00:00",
       "url": "https://www.nintendo.com/us/store/products/mega-man-x-legacy-collection-switch/",
       "cover": "",
       "genre": "أكشن",
@@ -281,7 +281,7 @@
       "price": 7.99,
       "regular": 19.99,
       "endsAt": "2026-12-07T07:59:59Z",
-      "checkedAt": "2026-12-05T22:22:46.312148+00:00",
+      "checkedAt": "2026-12-06T04:01:41.037517+00:00",
       "url": "https://www.nintendo.com/us/store/products/mega-man-x-legacy-collection-2-switch/",
       "cover": "",
       "genre": "أكشن",
@@ -302,7 +302,7 @@
       "price": 9.99,
       "regular": 19.99,
       "endsAt": "2026-12-07T07:59:59Z",
-      "checkedAt": "2026-12-05T22:22:46.312148+00:00",
+      "checkedAt": "2026-12-06T04:01:41.037517+00:00",
       "url": "https://www.nintendo.com/us/store/products/devil-may-cry-switch/",
       "cover": "",
       "genre": "أكشن",
@@ -323,7 +323,7 @@
       "price": 9.99,
       "regular": 19.99,
       "endsAt": "2026-12-07T07:59:59Z",
-      "checkedAt": "2026-12-05T22:22:46.312148+00:00",
+      "checkedAt": "2026-12-06T04:01:41.037517+00:00",
       "url": "https://www.nintendo.com/us/store/products/devil-may-cry-2-switch/",
       "cover": "",
       "genre": "أكشن",
@@ -344,7 +344,7 @@
       "price": 9.99,
       "regular": 19.99,
       "endsAt": "2026-12-07T07:59:59Z",
-      "checkedAt": "2026-12-05T22:22:46.312148+00:00",
+      "checkedAt": "2026-12-06T04:01:41.037517+00:00",
       "url": "https://www.nintendo.com/us/store/products/devil-may-cry-3-special-edition-switch/",
       "cover": "",
       "genre": "أكشن",
@@ -365,7 +365,7 @@
       "price": 9.99,
       "regular": 19.99,
       "endsAt": "2026-12-07T07:59:59Z",
-      "checkedAt": "2026-12-05T22:22:46.312148+00:00",
+      "checkedAt": "2026-12-06T04:01:41.037517+00:00",
       "url": "https://www.nintendo.com/us/store/products/okami-hd-switch/",
       "cover": "",
       "genre": "أكشن",
@@ -12086,6 +12086,11 @@
         "at": "2026-12-05T04:29:21.766178+00:00",
         "price": 4.99,
         "currency": "USD"
+      },
+      {
+        "at": "2026-12-06T04:01:41.037517+00:00",
+        "price": 4.99,
+        "currency": "USD"
       }
     ],
     "eshop-monster-hunter-stories-switch": [
@@ -12176,6 +12181,11 @@
       },
       {
         "at": "2026-12-05T04:29:21.766178+00:00",
+        "price": 9.99,
+        "currency": "USD"
+      },
+      {
+        "at": "2026-12-06T04:01:41.037517+00:00",
         "price": 9.99,
         "currency": "USD"
       }
@@ -12270,6 +12280,11 @@
         "at": "2026-12-05T04:29:21.766178+00:00",
         "price": 9.99,
         "currency": "USD"
+      },
+      {
+        "at": "2026-12-06T04:01:41.037517+00:00",
+        "price": 9.99,
+        "currency": "USD"
       }
     ],
     "eshop-monster-hunter-stories-collection-switch": [
@@ -12360,6 +12375,11 @@
       },
       {
         "at": "2026-12-05T04:29:21.766178+00:00",
+        "price": 14.99,
+        "currency": "USD"
+      },
+      {
+        "at": "2026-12-06T04:01:41.037517+00:00",
         "price": 14.99,
         "currency": "USD"
       }
@@ -12454,6 +12474,11 @@
         "at": "2026-12-05T04:29:21.766178+00:00",
         "price": 9.99,
         "currency": "USD"
+      },
+      {
+        "at": "2026-12-06T04:01:41.037517+00:00",
+        "price": 9.99,
+        "currency": "USD"
       }
     ],
     "eshop-resident-evil-switch": [
@@ -12544,6 +12569,11 @@
       },
       {
         "at": "2026-12-05T04:29:21.766178+00:00",
+        "price": 9.99,
+        "currency": "USD"
+      },
+      {
+        "at": "2026-12-06T04:01:41.037517+00:00",
         "price": 9.99,
         "currency": "USD"
       }
@@ -12638,6 +12668,11 @@
         "at": "2026-12-05T04:29:21.766178+00:00",
         "price": 9.99,
         "currency": "USD"
+      },
+      {
+        "at": "2026-12-06T04:01:41.037517+00:00",
+        "price": 9.99,
+        "currency": "USD"
       }
     ],
     "eshop-resident-evil-5-switch": [
@@ -12728,6 +12763,11 @@
       },
       {
         "at": "2026-12-05T04:29:21.766178+00:00",
+        "price": 9.99,
+        "currency": "USD"
+      },
+      {
+        "at": "2026-12-06T04:01:41.037517+00:00",
         "price": 9.99,
         "currency": "USD"
       }
@@ -12822,6 +12862,11 @@
         "at": "2026-12-05T04:29:21.766178+00:00",
         "price": 9.99,
         "currency": "USD"
+      },
+      {
+        "at": "2026-12-06T04:01:41.037517+00:00",
+        "price": 9.99,
+        "currency": "USD"
       }
     ],
     "eshop-mega-man-battle-network-legacy-collection-switch": [
@@ -12912,6 +12957,11 @@
       },
       {
         "at": "2026-12-05T04:29:21.766178+00:00",
+        "price": 19.99,
+        "currency": "USD"
+      },
+      {
+        "at": "2026-12-06T04:01:41.037517+00:00",
         "price": 19.99,
         "currency": "USD"
       }
@@ -13006,6 +13056,11 @@
         "at": "2026-12-05T04:29:21.766178+00:00",
         "price": 9.99,
         "currency": "USD"
+      },
+      {
+        "at": "2026-12-06T04:01:41.037517+00:00",
+        "price": 9.99,
+        "currency": "USD"
       }
     ],
     "eshop-mega-man-x-legacy-collection-switch": [
@@ -13096,6 +13151,11 @@
       },
       {
         "at": "2026-12-05T04:29:21.766178+00:00",
+        "price": 7.99,
+        "currency": "USD"
+      },
+      {
+        "at": "2026-12-06T04:01:41.037517+00:00",
         "price": 7.99,
         "currency": "USD"
       }
@@ -13190,6 +13250,11 @@
         "at": "2026-12-05T04:29:21.766178+00:00",
         "price": 7.99,
         "currency": "USD"
+      },
+      {
+        "at": "2026-12-06T04:01:41.037517+00:00",
+        "price": 7.99,
+        "currency": "USD"
       }
     ],
     "eshop-devil-may-cry-switch": [
@@ -13280,6 +13345,11 @@
       },
       {
         "at": "2026-12-05T04:29:21.766178+00:00",
+        "price": 9.99,
+        "currency": "USD"
+      },
+      {
+        "at": "2026-12-06T04:01:41.037517+00:00",
         "price": 9.99,
         "currency": "USD"
       }
@@ -13374,6 +13444,11 @@
         "at": "2026-12-05T04:29:21.766178+00:00",
         "price": 9.99,
         "currency": "USD"
+      },
+      {
+        "at": "2026-12-06T04:01:41.037517+00:00",
+        "price": 9.99,
+        "currency": "USD"
       }
     ],
     "eshop-devil-may-cry-3-special-edition-switch": [
@@ -13466,6 +13541,11 @@
         "at": "2026-12-05T04:29:21.766178+00:00",
         "price": 9.99,
         "currency": "USD"
+      },
+      {
+        "at": "2026-12-06T04:01:41.037517+00:00",
+        "price": 9.99,
+        "currency": "USD"
       }
     ],
     "eshop-okami-hd-switch": [
@@ -13556,6 +13636,11 @@
       },
       {
         "at": "2026-12-05T04:29:21.766178+00:00",
+        "price": 9.99,
+        "currency": "USD"
+      },
+      {
+        "at": "2026-12-06T04:01:41.037517+00:00",
         "price": 9.99,
         "currency": "USD"
       }
