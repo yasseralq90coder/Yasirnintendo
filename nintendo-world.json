@@ -1211,8 +1211,26 @@
       "verifiedAt": "2026-12-11"
     }
   ],
-  "catalogUpdatedAt": "2026-12-11T00:21:29.210572+00:00",
+  "catalogUpdatedAt": "2026-12-11T16:33:06.660661+00:00",
   "news": [
+    {
+      "id": "0f5b36be4c690469",
+      "title": "FromSoftware’s The Duskbloods launch date announced at The Game Awards 2026, coming exclusively for Nintendo Switch 2 on March 18, 2027",
+      "date": "2026-12-11",
+      "url": "https://www.nintendo.com/us/whatsnew/fromsoftwares-the-duskbloods-launch-date-announced-at-the-game-awards-2026-coming-exclusively-for-nintendo-switch-2-on-march-18-2027/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/fromsoftwares-the-duskbloods-launch-date-announced-at-the-game-awards-2026-coming-exclusively-for-nintendo-switch-2-on-march-18-2027/NS2_TheDuskbloods_KeyArt_1920x1080",
+      "category": "ألعاب",
+      "source": "Nintendo US"
+    },
+    {
+      "id": "f37e31cc515e463c",
+      "title": "Spyro: A Realm Beyond soars April 2 on Nintendo Switch 2",
+      "date": "2026-12-10",
+      "url": "https://www.nintendo.com/us/whatsnew/spyro-a-realm-beyond-soars-april-2-on-nintendo-switch-2/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/spyro-a-realm-beyond-soars-april-2-on-nintendo-switch-2/1920x1080_spyro_WN",
+      "category": "نينتندو",
+      "source": "Nintendo US"
+    },
     {
       "id": "83c884df8a8402b8",
       "title": "Adventure is afoot! Secret Caves arrive in Pikmin Bloom!",
@@ -1241,6 +1259,15 @@
       "source": "Nintendo US"
     },
     {
+      "id": "88a1da1a295719f3",
+      "title": "Keep your family’s experiences fun and safe with the Nintendo Switch Parental Controls app",
+      "date": "2026-12-07",
+      "url": "https://www.nintendo.com/us/whatsnew/keep-your-familys-experiences-fun-and-safe-with-the-nintendo-switch-parental-controls-app/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/keep-your-familys-experiences-fun-and-safe-with-the-nintendo-switch-parental-controls-app/2250x1266_pc2_EN",
+      "category": "نينتندو",
+      "source": "Nintendo US"
+    },
+    {
       "id": "9f48718c915cc0da",
       "title": "Listen back on 2026 with Nintendo Music",
       "date": "2026-12-07",
@@ -1255,15 +1282,6 @@
       "date": "2026-12-07",
       "url": "https://www.nintendo.com/us/whatsnew/unwrap-the-savings-with-a-limited-time-offer-on-nintendo-switch-2-nintendo-switch-sports-resort-bundle/",
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/retail-offers/2026/NSSR_HoidayBundle_digital_NOCL_Web_RetailOffers_1920x1080_nocopyESRB",
-      "category": "نينتندو",
-      "source": "Nintendo US"
-    },
-    {
-      "id": "88a1da1a295719f3",
-      "title": "Keep your family’s experiences fun and safe with the Nintendo Switch Parental Controls app",
-      "date": "2026-12-07",
-      "url": "https://www.nintendo.com/us/whatsnew/keep-your-familys-experiences-fun-and-safe-with-the-nintendo-switch-parental-controls-app/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/keep-your-familys-experiences-fun-and-safe-with-the-nintendo-switch-parental-controls-app/2250x1266_pc2_EN",
       "category": "نينتندو",
       "source": "Nintendo US"
     },
@@ -1295,15 +1313,6 @@
       "source": "Nintendo US"
     },
     {
-      "id": "c5a3bd4dbe706bc6",
-      "title": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition is out now! Live to fight. Fight to live.",
-      "date": "2026-12-03",
-      "url": "https://www.nintendo.com/us/whatsnew/xenoblade-chronicles-3-nintendo-switch-2-edition-is-out-now-live-to-fight-fight-to-live/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/xenoblade-chronicles-3-nintendo-switch-2-edition-is-out-now-live-to-fight-fight-to-live/2250x1266_availablenow",
-      "category": "نينتندو",
-      "source": "Nintendo US"
-    },
-    {
       "id": "6edf928fd5baca9d",
       "title": "Become a monster wrangler in DRAGON QUEST MONSTERS: The Withered World!",
       "date": "2026-12-03",
@@ -1313,20 +1322,20 @@
       "source": "Nintendo US"
     },
     {
+      "id": "c5a3bd4dbe706bc6",
+      "title": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition is out now! Live to fight. Fight to live.",
+      "date": "2026-12-03",
+      "url": "https://www.nintendo.com/us/whatsnew/xenoblade-chronicles-3-nintendo-switch-2-edition-is-out-now-live-to-fight-fight-to-live/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/xenoblade-chronicles-3-nintendo-switch-2-edition-is-out-now-live-to-fight-fight-to-live/2250x1266_availablenow",
+      "category": "نينتندو",
+      "source": "Nintendo US"
+    },
+    {
       "id": "027aad478b393f60",
       "title": "Level up your gaming with these upgrade packs for Nintendo Switch 2!",
       "date": "2026-12-02",
       "url": "https://www.nintendo.com/us/whatsnew/level-up-your-gaming-with-these-upgrade-packs-for-nintendo-switch-2/",
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/level-up-your-gaming-with-these-upgrade-packs-for-nintendo-switch-2/2250x1266_upgrades_EN",
-      "category": "نينتندو",
-      "source": "Nintendo US"
-    },
-    {
-      "id": "a0a5c3e481f390e9",
-      "title": "Enjoy festive fun with Season 1 Reloaded in Call of Duty: Modern Warfare 4 and Warzone",
-      "date": "2026-12-02",
-      "url": "https://www.nintendo.com/us/whatsnew/enjoy-festive-fun-with-season-1-reloaded-in-call-of-duty-modern-warfare-4-and-warzone/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/enjoy-festive-fun-with-season-1-reloaded-in-call-of-duty-modern-warfare-4-and-warzone/COD_Season_1.5_Key_Art_1",
       "category": "نينتندو",
       "source": "Nintendo US"
     },
@@ -1345,6 +1354,15 @@
       "date": "2026-12-02",
       "url": "https://www.nintendo.com/us/whatsnew/gifting-a-nintendo-switch-2-system-check-out-these-tips/",
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/gifting-a-nintendo-switch-2-system-check-out-these-tips/Happy-Holidays",
+      "category": "نينتندو",
+      "source": "Nintendo US"
+    },
+    {
+      "id": "a0a5c3e481f390e9",
+      "title": "Enjoy festive fun with Season 1 Reloaded in Call of Duty: Modern Warfare 4 and Warzone",
+      "date": "2026-12-02",
+      "url": "https://www.nintendo.com/us/whatsnew/enjoy-festive-fun-with-season-1-reloaded-in-call-of-duty-modern-warfare-4-and-warzone/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/enjoy-festive-fun-with-season-1-reloaded-in-call-of-duty-modern-warfare-4-and-warzone/COD_Season_1.5_Key_Art_1",
       "category": "نينتندو",
       "source": "Nintendo US"
     },
@@ -1376,20 +1394,20 @@
       "source": "Nintendo US"
     },
     {
-      "id": "e8214eb188b26bba",
-      "title": "Customize your style and wow the competition in Nintendo Switch Sports Resort!",
-      "date": "2026-11-25",
-      "url": "https://www.nintendo.com/us/whatsnew/customize-your-style-and-wow-the-competition-in-nintendo-switch-sports-resort/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/customize-your-style-and-wow-the-competition-in-nintendo-switch-sports-resort/2250x1266_style_EN",
-      "category": "نينتندو",
-      "source": "Nintendo US"
-    },
-    {
       "id": "87cafdad37268920",
       "title": "Nom nom nom!",
       "date": "2026-11-25",
       "url": "https://www.nintendo.com/us/whatsnew/nom-nom-nom/",
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/nom-nom-nom/2250x1266_food_EN",
+      "category": "نينتندو",
+      "source": "Nintendo US"
+    },
+    {
+      "id": "e8214eb188b26bba",
+      "title": "Customize your style and wow the competition in Nintendo Switch Sports Resort!",
+      "date": "2026-11-25",
+      "url": "https://www.nintendo.com/us/whatsnew/customize-your-style-and-wow-the-competition-in-nintendo-switch-sports-resort/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/customize-your-style-and-wow-the-competition-in-nintendo-switch-sports-resort/2250x1266_style_EN",
       "category": "نينتندو",
       "source": "Nintendo US"
     },
@@ -1439,20 +1457,20 @@
       "source": "Nintendo US"
     },
     {
-      "id": "54fa18e79f9abd1b",
-      "title": "Get to know fearless bounty hunter Samus Aran with these games",
-      "date": "2026-11-19",
-      "url": "https://www.nintendo.com/us/whatsnew/get-to-know-fearless-bounty-hunter-samus-aran-with-these-games/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/get-to-know-fearless-bounty-hunter-samus-aran-with-these-games/2250x1266_Switch_News_samus",
-      "category": "ألعاب",
-      "source": "Nintendo US"
-    },
-    {
       "id": "04c03b371a5fa25f",
       "title": "Adventure Awaits: Save on a daring selection of digital games",
       "date": "2026-11-19",
       "url": "https://www.nintendo.com/us/whatsnew/adventure-awaits-save-on-a-daring-selection-of-digital-games/",
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/adventure-awaits-save-on-a-daring-selection-of-digital-games/1920x1080-EN",
+      "category": "ألعاب",
+      "source": "Nintendo US"
+    },
+    {
+      "id": "54fa18e79f9abd1b",
+      "title": "Get to know fearless bounty hunter Samus Aran with these games",
+      "date": "2026-11-19",
+      "url": "https://www.nintendo.com/us/whatsnew/get-to-know-fearless-bounty-hunter-samus-aran-with-these-games/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/get-to-know-fearless-bounty-hunter-samus-aran-with-these-games/2250x1266_Switch_News_samus",
       "category": "ألعاب",
       "source": "Nintendo US"
     },
@@ -1464,27 +1482,9 @@
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/the-legend-of-zelda-ocarina-of-time-cards-coming-to-the-nintendo-today-app/1920x1080_EN",
       "category": "ألعاب",
       "source": "Nintendo US"
-    },
-    {
-      "id": "3efd5d40acf099ac",
-      "title": "The Keepsake Sea sets sail in Disney Dreamlight Valley",
-      "date": "2026-11-18",
-      "url": "https://www.nintendo.com/us/whatsnew/the-keepsake-sea-sets-sail-in-disney-dreamlight-valley/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/the-keepsake-sea-sets-sail-in-disney-dreamlight-valley/Thumbnail_-_Expansion_4_Key_Art",
-      "category": "نينتندو",
-      "source": "Nintendo US"
-    },
-    {
-      "id": "a7c5361903539d55",
-      "title": "Congrats to The Game Awards 2026 nominees",
-      "date": "2026-11-17",
-      "url": "https://www.nintendo.com/us/whatsnew/congrats-to-the-game-awards-2026-nominees/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/congrats-to-the-game-awards-2026-nominees/TGA26_KeyArt_16x9_wdate",
-      "category": "ألعاب",
-      "source": "Nintendo US"
     }
   ],
-  "newsUpdatedAt": "2026-12-11T00:21:29.261174+00:00",
+  "newsUpdatedAt": "2026-12-11T16:33:06.690089+00:00",
   "version": 1,
   "refreshErrors": [],
   "devices": [
