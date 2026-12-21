@@ -1211,8 +1211,17 @@
       "verifiedAt": "2026-12-21"
     }
   ],
-  "catalogUpdatedAt": "2026-12-21T09:17:17.368846+00:00",
+  "catalogUpdatedAt": "2026-12-21T19:14:22.823948+00:00",
   "news": [
+    {
+      "id": "7ab7d46beba15e1c",
+      "title": "Play the Hits: Save on a variety of must-play digital games!",
+      "date": "2026-12-21",
+      "url": "https://www.nintendo.com/us/whatsnew/play-the-hits-save-on-a-variety-of-must-play-digital-games/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/merchandising/Sales%20and%20Deals/2026/Play%20the%20Hits/Web_merch_1920x1080_feature_banner-EN",
+      "category": "ألعاب",
+      "source": "Nintendo US"
+    },
     {
       "id": "1421a53089e94b34",
       "title": "Get Beginner’s Town-Building Item Sets in Pokémon Pokopia!",
@@ -1250,12 +1259,12 @@
       "source": "Nintendo US"
     },
     {
-      "id": "4cbf5124d5e766fa",
-      "title": "Join the Delibird Gift Collection event in Pokémon Pokopia",
+      "id": "8a5d74489cc20e8f",
+      "title": "Time to put on your puzzle-solving hat! Professor Layton and the New World of Steam is out now.",
       "date": "2026-12-14",
-      "url": "https://www.nintendo.com/us/whatsnew/join-the-delibird-gift-collection-event-in-pokemon-pokopia/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/join-the-delibird-gift-collection-event-in-pokemon-pokopia/16X9-07-PP_Dec_EN",
-      "category": "ألعاب",
+      "url": "https://www.nintendo.com/us/whatsnew/time-to-put-on-your-puzzle-solving-hat-professor-layton-and-the-new-world-of-steam-is-out-now/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/time-to-put-on-your-puzzle-solving-hat-professor-layton-and-the-new-world-of-steam-is-out-now/2250x1266_availablenow",
+      "category": "نينتندو",
       "source": "Nintendo US"
     },
     {
@@ -1268,12 +1277,12 @@
       "source": "Nintendo US"
     },
     {
-      "id": "8a5d74489cc20e8f",
-      "title": "Time to put on your puzzle-solving hat! Professor Layton and the New World of Steam is out now.",
+      "id": "4cbf5124d5e766fa",
+      "title": "Join the Delibird Gift Collection event in Pokémon Pokopia",
       "date": "2026-12-14",
-      "url": "https://www.nintendo.com/us/whatsnew/time-to-put-on-your-puzzle-solving-hat-professor-layton-and-the-new-world-of-steam-is-out-now/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/time-to-put-on-your-puzzle-solving-hat-professor-layton-and-the-new-world-of-steam-is-out-now/2250x1266_availablenow",
-      "category": "نينتندو",
+      "url": "https://www.nintendo.com/us/whatsnew/join-the-delibird-gift-collection-event-in-pokemon-pokopia/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/join-the-delibird-gift-collection-event-in-pokemon-pokopia/16X9-07-PP_Dec_EN",
+      "category": "ألعاب",
       "source": "Nintendo US"
     },
     {
@@ -1331,15 +1340,6 @@
       "source": "Nintendo US"
     },
     {
-      "id": "9b6f00c19651f242",
-      "title": "Unwrap the savings with a limited-time offer on Nintendo Switch 2 + Nintendo Switch Sports Resort bundle",
-      "date": "2026-12-07",
-      "url": "https://www.nintendo.com/us/whatsnew/unwrap-the-savings-with-a-limited-time-offer-on-nintendo-switch-2-nintendo-switch-sports-resort-bundle/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/retail-offers/2026/December%20promos/MKG_NSSR_HolidayBundle_TotalSavingsBanners_32579_1_1920x1080_Nstore-100",
-      "category": "نينتندو",
-      "source": "Nintendo US"
-    },
-    {
       "id": "88a1da1a295719f3",
       "title": "Keep your family’s experiences fun and safe with the Nintendo Switch Parental Controls app",
       "date": "2026-12-07",
@@ -1354,6 +1354,15 @@
       "date": "2026-12-07",
       "url": "https://www.nintendo.com/us/whatsnew/listen-back-on-2026-with-nintendo-music/",
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/listen-back-on-2026-with-nintendo-music/1920x1080_Web_Merch_EN",
+      "category": "نينتندو",
+      "source": "Nintendo US"
+    },
+    {
+      "id": "9b6f00c19651f242",
+      "title": "Unwrap the savings with a limited-time offer on Nintendo Switch 2 + Nintendo Switch Sports Resort bundle",
+      "date": "2026-12-07",
+      "url": "https://www.nintendo.com/us/whatsnew/unwrap-the-savings-with-a-limited-time-offer-on-nintendo-switch-2-nintendo-switch-sports-resort-bundle/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/retail-offers/2026/December%20promos/MKG_NSSR_HolidayBundle_TotalSavingsBanners_32579_1_1920x1080_Nstore-100",
       "category": "نينتندو",
       "source": "Nintendo US"
     },
@@ -1376,21 +1385,21 @@
       "source": "Nintendo US"
     },
     {
-      "id": "0561fb0b260e3415",
-      "title": "Watch the season’s best compete in the Mario Kart World Fall Cup 2026 tournament",
-      "date": "2026-12-03",
-      "url": "https://www.nintendo.com/us/whatsnew/watch-the-seasons-best-compete-in-the-mario-kart-world-fall-cup-2026-tournament/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/watch-the-seasons-best-compete-in-the-mario-kart-world-fall-cup-2026-tournament/MKG_MKW_FallCup2026_30005_FallCup_July_1920_x_1080px",
-      "category": "ألعاب",
-      "source": "Nintendo US"
-    },
-    {
       "id": "c5a3bd4dbe706bc6",
       "title": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition is out now! Live to fight. Fight to live.",
       "date": "2026-12-03",
       "url": "https://www.nintendo.com/us/whatsnew/xenoblade-chronicles-3-nintendo-switch-2-edition-is-out-now-live-to-fight-fight-to-live/",
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/xenoblade-chronicles-3-nintendo-switch-2-edition-is-out-now-live-to-fight-fight-to-live/2250x1266_availablenow",
       "category": "نينتندو",
+      "source": "Nintendo US"
+    },
+    {
+      "id": "0561fb0b260e3415",
+      "title": "Watch the season’s best compete in the Mario Kart World Fall Cup 2026 tournament",
+      "date": "2026-12-03",
+      "url": "https://www.nintendo.com/us/whatsnew/watch-the-seasons-best-compete-in-the-mario-kart-world-fall-cup-2026-tournament/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/watch-the-seasons-best-compete-in-the-mario-kart-world-fall-cup-2026-tournament/MKG_MKW_FallCup2026_30005_FallCup_July_1920_x_1080px",
+      "category": "ألعاب",
       "source": "Nintendo US"
     },
     {
@@ -1473,18 +1482,9 @@
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/icon-elements-inspired-by-the-rhythm-heaven-groove-game-are-here-for-a-limited-time-nov-2026/CS-32452-L-Hub-MissionsRewards-Icons-RHG-Social-EN_v01",
       "category": "NSO",
       "source": "Nintendo US"
-    },
-    {
-      "id": "87cafdad37268920",
-      "title": "Nom nom nom!",
-      "date": "2026-11-25",
-      "url": "https://www.nintendo.com/us/whatsnew/nom-nom-nom/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/nom-nom-nom/2250x1266_food_EN",
-      "category": "نينتندو",
-      "source": "Nintendo US"
     }
   ],
-  "newsUpdatedAt": "2026-12-21T09:17:17.458449+00:00",
+  "newsUpdatedAt": "2026-12-21T19:14:22.845454+00:00",
   "version": 1,
   "refreshErrors": [],
   "devices": [
