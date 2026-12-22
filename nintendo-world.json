@@ -1211,8 +1211,17 @@
       "verifiedAt": "2026-12-22"
     }
   ],
-  "catalogUpdatedAt": "2026-12-22T09:09:36.501093+00:00",
+  "catalogUpdatedAt": "2026-12-22T16:57:37.629928+00:00",
   "news": [
+    {
+      "id": "95d9c53c793a85d2",
+      "title": "The Legend of Zelda (Movie) Direct 12.22.2026",
+      "date": "2026-12-22",
+      "url": "https://www.nintendo.com/us/whatsnew/the-legend-of-zelda-movie-direct-12-22-2026/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/the-legend-of-zelda-movie-direct-12-22-2026/1920x1080_ZD_FeatureBanner",
+      "category": "ألعاب",
+      "source": "Nintendo US"
+    },
     {
       "id": "7ab7d46beba15e1c",
       "title": "Play the Hits: Save on a variety of must-play digital games!",
@@ -1340,20 +1349,20 @@
       "source": "Nintendo US"
     },
     {
-      "id": "88a1da1a295719f3",
-      "title": "Keep your family’s experiences fun and safe with the Nintendo Switch Parental Controls app",
-      "date": "2026-12-07",
-      "url": "https://www.nintendo.com/us/whatsnew/keep-your-familys-experiences-fun-and-safe-with-the-nintendo-switch-parental-controls-app/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/keep-your-familys-experiences-fun-and-safe-with-the-nintendo-switch-parental-controls-app/2250x1266_pc2_EN",
-      "category": "نينتندو",
-      "source": "Nintendo US"
-    },
-    {
       "id": "9f48718c915cc0da",
       "title": "Listen back on 2026 with Nintendo Music",
       "date": "2026-12-07",
       "url": "https://www.nintendo.com/us/whatsnew/listen-back-on-2026-with-nintendo-music/",
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/listen-back-on-2026-with-nintendo-music/1920x1080_Web_Merch_EN",
+      "category": "نينتندو",
+      "source": "Nintendo US"
+    },
+    {
+      "id": "88a1da1a295719f3",
+      "title": "Keep your family’s experiences fun and safe with the Nintendo Switch Parental Controls app",
+      "date": "2026-12-07",
+      "url": "https://www.nintendo.com/us/whatsnew/keep-your-familys-experiences-fun-and-safe-with-the-nintendo-switch-parental-controls-app/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/keep-your-familys-experiences-fun-and-safe-with-the-nintendo-switch-parental-controls-app/2250x1266_pc2_EN",
       "category": "نينتندو",
       "source": "Nintendo US"
     },
@@ -1412,12 +1421,12 @@
       "source": "Nintendo US"
     },
     {
-      "id": "3e8acbe818da1025",
-      "title": "Show a passion for fashion with new features announced for Pokémon Pokopia Expansion Pass—Part 2: Dazzling Decorations",
+      "id": "a0a5c3e481f390e9",
+      "title": "Enjoy festive fun with Season 1 Reloaded in Call of Duty: Modern Warfare 4 and Warzone",
       "date": "2026-12-02",
-      "url": "https://www.nintendo.com/us/whatsnew/show-a-passion-for-fashion-with-new-features-announced-for-pokemon-pokopia-expansion-pass-part-2-dazzling-decorations/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/show-a-passion-for-fashion-with-new-features-announced-for-pokemon-pokopia-expansion-pass-part-2-dazzling-decorations/Pokemon_Pokopia_Expansion_Pass_Dazzling_Decorations_Screenshot_2_ENUS",
-      "category": "ألعاب",
+      "url": "https://www.nintendo.com/us/whatsnew/enjoy-festive-fun-with-season-1-reloaded-in-call-of-duty-modern-warfare-4-and-warzone/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/enjoy-festive-fun-with-season-1-reloaded-in-call-of-duty-modern-warfare-4-and-warzone/COD_Season_1.5_Key_Art_1",
+      "category": "نينتندو",
       "source": "Nintendo US"
     },
     {
@@ -1430,21 +1439,21 @@
       "source": "Nintendo US"
     },
     {
-      "id": "a0a5c3e481f390e9",
-      "title": "Enjoy festive fun with Season 1 Reloaded in Call of Duty: Modern Warfare 4 and Warzone",
-      "date": "2026-12-02",
-      "url": "https://www.nintendo.com/us/whatsnew/enjoy-festive-fun-with-season-1-reloaded-in-call-of-duty-modern-warfare-4-and-warzone/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/enjoy-festive-fun-with-season-1-reloaded-in-call-of-duty-modern-warfare-4-and-warzone/COD_Season_1.5_Key_Art_1",
-      "category": "نينتندو",
-      "source": "Nintendo US"
-    },
-    {
       "id": "027aad478b393f60",
       "title": "Level up your gaming with these upgrade packs for Nintendo Switch 2!",
       "date": "2026-12-02",
       "url": "https://www.nintendo.com/us/whatsnew/level-up-your-gaming-with-these-upgrade-packs-for-nintendo-switch-2/",
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/level-up-your-gaming-with-these-upgrade-packs-for-nintendo-switch-2/2250x1266_upgrades_EN",
       "category": "نينتندو",
+      "source": "Nintendo US"
+    },
+    {
+      "id": "3e8acbe818da1025",
+      "title": "Show a passion for fashion with new features announced for Pokémon Pokopia Expansion Pass—Part 2: Dazzling Decorations",
+      "date": "2026-12-02",
+      "url": "https://www.nintendo.com/us/whatsnew/show-a-passion-for-fashion-with-new-features-announced-for-pokemon-pokopia-expansion-pass-part-2-dazzling-decorations/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/show-a-passion-for-fashion-with-new-features-announced-for-pokemon-pokopia-expansion-pass-part-2-dazzling-decorations/Pokemon_Pokopia_Expansion_Pass_Dazzling_Decorations_Screenshot_2_ENUS",
+      "category": "ألعاب",
       "source": "Nintendo US"
     },
     {
@@ -1473,18 +1482,9 @@
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000122696/f9c705e8b4990d25cd97239bbf8efc941fdcb39730e6fcb193b72eb3bfe38b73",
       "category": "ألعاب",
       "source": "Nintendo US"
-    },
-    {
-      "id": "b1d622c82e8d2d67",
-      "title": "Icon elements inspired by the Rhythm Heaven Groove game are here for a limited time",
-      "date": "2026-11-25",
-      "url": "https://www.nintendo.com/us/whatsnew/icon-elements-inspired-by-the-rhythm-heaven-groove-game-are-here-for-a-limited-time-nov-2026/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/icon-elements-inspired-by-the-rhythm-heaven-groove-game-are-here-for-a-limited-time-nov-2026/CS-32452-L-Hub-MissionsRewards-Icons-RHG-Social-EN_v01",
-      "category": "NSO",
-      "source": "Nintendo US"
     }
   ],
-  "newsUpdatedAt": "2026-12-22T09:09:36.562016+00:00",
+  "newsUpdatedAt": "2026-12-22T16:57:37.768873+00:00",
   "version": 1,
   "refreshErrors": [],
   "devices": [
