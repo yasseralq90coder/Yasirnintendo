@@ -1211,7 +1211,7 @@
       "verifiedAt": "2026-12-22"
     }
   ],
-  "catalogUpdatedAt": "2026-12-22T16:57:37.629928+00:00",
+  "catalogUpdatedAt": "2026-12-22T22:10:28.716459+00:00",
   "news": [
     {
       "id": "95d9c53c793a85d2",
@@ -1219,6 +1219,15 @@
       "date": "2026-12-22",
       "url": "https://www.nintendo.com/us/whatsnew/the-legend-of-zelda-movie-direct-12-22-2026/",
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/the-legend-of-zelda-movie-direct-12-22-2026/1920x1080_ZD_FeatureBanner",
+      "category": "ألعاب",
+      "source": "Nintendo US"
+    },
+    {
+      "id": "5de2e2e6e6d1d7c9",
+      "title": "Join the Mario Tennis Fever Open January 2027",
+      "date": "2026-12-22",
+      "url": "https://www.nintendo.com/us/whatsnew/join-the-mario-tennis-fever-open-january-2027/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/join-the-mario-tennis-fever-open-january-2027/EVT_MTF_OpenEvent_DigitalAssets_31734_R2_EVT_MTFOpen_JAN2027_MAIN_1920X1080_EN",
       "category": "ألعاب",
       "source": "Nintendo US"
     },
@@ -1277,21 +1286,21 @@
       "source": "Nintendo US"
     },
     {
-      "id": "0783cd1666b37d7f",
-      "title": "New updates for the Nintendo Classics library of games!",
-      "date": "2026-12-14",
-      "url": "https://www.nintendo.com/us/whatsnew/new-updates-for-the-nintendo-classics-library-of-games-dec-2026/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/new-updates-for-the-nintendo-classics-library-of-games-dec-2026/2250x1266_NSO_Dec",
-      "category": "NSO",
-      "source": "Nintendo US"
-    },
-    {
       "id": "4cbf5124d5e766fa",
       "title": "Join the Delibird Gift Collection event in Pokémon Pokopia",
       "date": "2026-12-14",
       "url": "https://www.nintendo.com/us/whatsnew/join-the-delibird-gift-collection-event-in-pokemon-pokopia/",
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/join-the-delibird-gift-collection-event-in-pokemon-pokopia/16X9-07-PP_Dec_EN",
       "category": "ألعاب",
+      "source": "Nintendo US"
+    },
+    {
+      "id": "0783cd1666b37d7f",
+      "title": "New updates for the Nintendo Classics library of games!",
+      "date": "2026-12-14",
+      "url": "https://www.nintendo.com/us/whatsnew/new-updates-for-the-nintendo-classics-library-of-games-dec-2026/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/new-updates-for-the-nintendo-classics-library-of-games-dec-2026/2250x1266_NSO_Dec",
+      "category": "NSO",
       "source": "Nintendo US"
     },
     {
@@ -1322,21 +1331,21 @@
       "source": "Nintendo US"
     },
     {
-      "id": "83c884df8a8402b8",
-      "title": "Adventure is afoot! Secret Caves arrive in Pikmin Bloom!",
-      "date": "2026-12-09",
-      "url": "https://www.nintendo.com/us/whatsnew/mobile-news-adventure-is-afoot-secret-caves-arrive-in-pikmin-bloom/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/mobile-news-adventure-is-afoot-secret-caves-arrive-in-pikmin-bloom/SecretCave_MainKV_1920x1080_NIAEmail_Global_1",
-      "category": "نينتندو",
-      "source": "Nintendo US"
-    },
-    {
       "id": "a0aa2e56df11285d",
       "title": "Part 2 of the Pokémon Pokopia Expansion Pass paid DLC is out now! It's time to get fancy.",
       "date": "2026-12-09",
       "url": "https://www.nintendo.com/us/whatsnew/part-2-of-the-pokemon-pokopia-expansion-pass-paid-dlc-is-out-now-its-time-to-get-fancy/",
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/part-2-of-the-pokemon-pokopia-expansion-pass-paid-dlc-is-out-now-its-time-to-get-fancy/2250x1266_wave2_EN",
       "category": "ألعاب",
+      "source": "Nintendo US"
+    },
+    {
+      "id": "83c884df8a8402b8",
+      "title": "Adventure is afoot! Secret Caves arrive in Pikmin Bloom!",
+      "date": "2026-12-09",
+      "url": "https://www.nintendo.com/us/whatsnew/mobile-news-adventure-is-afoot-secret-caves-arrive-in-pikmin-bloom/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/mobile-news-adventure-is-afoot-secret-caves-arrive-in-pikmin-bloom/SecretCave_MainKV_1920x1080_NIAEmail_Global_1",
+      "category": "نينتندو",
       "source": "Nintendo US"
     },
     {
@@ -1349,11 +1358,11 @@
       "source": "Nintendo US"
     },
     {
-      "id": "9f48718c915cc0da",
-      "title": "Listen back on 2026 with Nintendo Music",
+      "id": "9b6f00c19651f242",
+      "title": "Unwrap the savings with a limited-time offer on Nintendo Switch 2 + Nintendo Switch Sports Resort bundle",
       "date": "2026-12-07",
-      "url": "https://www.nintendo.com/us/whatsnew/listen-back-on-2026-with-nintendo-music/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/listen-back-on-2026-with-nintendo-music/1920x1080_Web_Merch_EN",
+      "url": "https://www.nintendo.com/us/whatsnew/unwrap-the-savings-with-a-limited-time-offer-on-nintendo-switch-2-nintendo-switch-sports-resort-bundle/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/retail-offers/2026/December%20promos/MKG_NSSR_HolidayBundle_TotalSavingsBanners_32579_1_1920x1080_Nstore-100",
       "category": "نينتندو",
       "source": "Nintendo US"
     },
@@ -1367,11 +1376,11 @@
       "source": "Nintendo US"
     },
     {
-      "id": "9b6f00c19651f242",
-      "title": "Unwrap the savings with a limited-time offer on Nintendo Switch 2 + Nintendo Switch Sports Resort bundle",
+      "id": "9f48718c915cc0da",
+      "title": "Listen back on 2026 with Nintendo Music",
       "date": "2026-12-07",
-      "url": "https://www.nintendo.com/us/whatsnew/unwrap-the-savings-with-a-limited-time-offer-on-nintendo-switch-2-nintendo-switch-sports-resort-bundle/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/retail-offers/2026/December%20promos/MKG_NSSR_HolidayBundle_TotalSavingsBanners_32579_1_1920x1080_Nstore-100",
+      "url": "https://www.nintendo.com/us/whatsnew/listen-back-on-2026-with-nintendo-music/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/listen-back-on-2026-with-nintendo-music/1920x1080_Web_Merch_EN",
       "category": "نينتندو",
       "source": "Nintendo US"
     },
@@ -1421,20 +1430,20 @@
       "source": "Nintendo US"
     },
     {
-      "id": "a0a5c3e481f390e9",
-      "title": "Enjoy festive fun with Season 1 Reloaded in Call of Duty: Modern Warfare 4 and Warzone",
-      "date": "2026-12-02",
-      "url": "https://www.nintendo.com/us/whatsnew/enjoy-festive-fun-with-season-1-reloaded-in-call-of-duty-modern-warfare-4-and-warzone/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/enjoy-festive-fun-with-season-1-reloaded-in-call-of-duty-modern-warfare-4-and-warzone/COD_Season_1.5_Key_Art_1",
-      "category": "نينتندو",
-      "source": "Nintendo US"
-    },
-    {
       "id": "d39d6c61f7daa2e5",
       "title": "Gifting a Nintendo Switch 2 system? Check out these tips!",
       "date": "2026-12-02",
       "url": "https://www.nintendo.com/us/whatsnew/gifting-a-nintendo-switch-2-system-check-out-these-tips/",
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/gifting-a-nintendo-switch-2-system-check-out-these-tips/Happy-Holidays",
+      "category": "نينتندو",
+      "source": "Nintendo US"
+    },
+    {
+      "id": "a0a5c3e481f390e9",
+      "title": "Enjoy festive fun with Season 1 Reloaded in Call of Duty: Modern Warfare 4 and Warzone",
+      "date": "2026-12-02",
+      "url": "https://www.nintendo.com/us/whatsnew/enjoy-festive-fun-with-season-1-reloaded-in-call-of-duty-modern-warfare-4-and-warzone/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/enjoy-festive-fun-with-season-1-reloaded-in-call-of-duty-modern-warfare-4-and-warzone/COD_Season_1.5_Key_Art_1",
       "category": "نينتندو",
       "source": "Nintendo US"
     },
@@ -1473,18 +1482,9 @@
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/my-nintendo-november-wrap-up-2026/NOA__News_WrapUp_Article_1920x1080_Nov2026",
       "category": "نينتندو",
       "source": "Nintendo US"
-    },
-    {
-      "id": "1d59aaa3573590ac",
-      "title": "Watch the Xenoblade Chronicles 3 – Nintendo Switch 2 Edition Overview trailer ahead of the game launch on Dec. 3!",
-      "date": "2026-11-25",
-      "url": "https://www.nintendo.com/us/whatsnew/watch-the-xenoblade-chronicles-3-nintendo-switch-2-edition-overview-trailer-ahead-of-the-game-launch-on-dec-3/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000122696/f9c705e8b4990d25cd97239bbf8efc941fdcb39730e6fcb193b72eb3bfe38b73",
-      "category": "ألعاب",
-      "source": "Nintendo US"
     }
   ],
-  "newsUpdatedAt": "2026-12-22T16:57:37.768873+00:00",
+  "newsUpdatedAt": "2026-12-22T22:10:28.775496+00:00",
   "version": 1,
   "refreshErrors": [],
   "devices": [
