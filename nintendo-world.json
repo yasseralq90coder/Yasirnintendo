@@ -1211,8 +1211,17 @@
       "verifiedAt": "2026-12-24"
     }
   ],
-  "catalogUpdatedAt": "2026-12-24T18:56:13.655726+00:00",
+  "catalogUpdatedAt": "2026-12-24T23:35:39.518061+00:00",
   "news": [
+    {
+      "id": "36a166996a80d433",
+      "title": "Nintendo Today! app update brings new ways to categorize and follow your interests",
+      "date": "2026-12-24",
+      "url": "https://www.nintendo.com/us/whatsnew/nintendo-today-app-update-brings-new-ways-to-categorize-and-follow-your-interests/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/nintendo-today-app-update-brings-new-ways-to-categorize-and-follow-your-interests/Nintnedo-Today-V5",
+      "category": "نينتندو",
+      "source": "Nintendo US"
+    },
     {
       "id": "6008aa90ef475b64",
       "title": "My Nintendo December Wrap-Up",
@@ -1241,20 +1250,20 @@
       "source": "Nintendo US"
     },
     {
-      "id": "5de2e2e6e6d1d7c9",
-      "title": "Join the Mario Tennis Fever Open January 2027",
-      "date": "2026-12-22",
-      "url": "https://www.nintendo.com/us/whatsnew/join-the-mario-tennis-fever-open-january-2027/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/join-the-mario-tennis-fever-open-january-2027/EVT_MTF_OpenEvent_DigitalAssets_31734_R2_EVT_MTFOpen_JAN2027_MAIN_1920X1080_EN",
-      "category": "ألعاب",
-      "source": "Nintendo US"
-    },
-    {
       "id": "95d9c53c793a85d2",
       "title": "The Legend of Zelda (Movie) Direct 12.22.2026",
       "date": "2026-12-22",
       "url": "https://www.nintendo.com/us/whatsnew/the-legend-of-zelda-movie-direct-12-22-2026/",
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/the-legend-of-zelda-movie-direct-12-22-2026/1920x1080_ZD_FeatureBanner",
+      "category": "ألعاب",
+      "source": "Nintendo US"
+    },
+    {
+      "id": "5de2e2e6e6d1d7c9",
+      "title": "Join the Mario Tennis Fever Open January 2027",
+      "date": "2026-12-22",
+      "url": "https://www.nintendo.com/us/whatsnew/join-the-mario-tennis-fever-open-january-2027/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/join-the-mario-tennis-fever-open-january-2027/EVT_MTF_OpenEvent_DigitalAssets_31734_R2_EVT_MTFOpen_JAN2027_MAIN_1920X1080_EN",
       "category": "ألعاب",
       "source": "Nintendo US"
     },
@@ -1304,6 +1313,15 @@
       "source": "Nintendo US"
     },
     {
+      "id": "8a5d74489cc20e8f",
+      "title": "Time to put on your puzzle-solving hat! Professor Layton and the New World of Steam is out now.",
+      "date": "2026-12-14",
+      "url": "https://www.nintendo.com/us/whatsnew/time-to-put-on-your-puzzle-solving-hat-professor-layton-and-the-new-world-of-steam-is-out-now/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/time-to-put-on-your-puzzle-solving-hat-professor-layton-and-the-new-world-of-steam-is-out-now/2250x1266_availablenow",
+      "category": "نينتندو",
+      "source": "Nintendo US"
+    },
+    {
       "id": "0783cd1666b37d7f",
       "title": "New updates for the Nintendo Classics library of games!",
       "date": "2026-12-14",
@@ -1319,15 +1337,6 @@
       "url": "https://www.nintendo.com/us/whatsnew/join-the-delibird-gift-collection-event-in-pokemon-pokopia/",
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/join-the-delibird-gift-collection-event-in-pokemon-pokopia/16X9-07-PP_Dec_EN",
       "category": "ألعاب",
-      "source": "Nintendo US"
-    },
-    {
-      "id": "8a5d74489cc20e8f",
-      "title": "Time to put on your puzzle-solving hat! Professor Layton and the New World of Steam is out now.",
-      "date": "2026-12-14",
-      "url": "https://www.nintendo.com/us/whatsnew/time-to-put-on-your-puzzle-solving-hat-professor-layton-and-the-new-world-of-steam-is-out-now/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/time-to-put-on-your-puzzle-solving-hat-professor-layton-and-the-new-world-of-steam-is-out-now/2250x1266_availablenow",
-      "category": "نينتندو",
       "source": "Nintendo US"
     },
     {
@@ -1385,6 +1394,15 @@
       "source": "Nintendo US"
     },
     {
+      "id": "88a1da1a295719f3",
+      "title": "Keep your family’s experiences fun and safe with the Nintendo Switch Parental Controls app",
+      "date": "2026-12-07",
+      "url": "https://www.nintendo.com/us/whatsnew/keep-your-familys-experiences-fun-and-safe-with-the-nintendo-switch-parental-controls-app/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/keep-your-familys-experiences-fun-and-safe-with-the-nintendo-switch-parental-controls-app/2250x1266_pc2_EN",
+      "category": "نينتندو",
+      "source": "Nintendo US"
+    },
+    {
       "id": "9f48718c915cc0da",
       "title": "Listen back on 2026 with Nintendo Music",
       "date": "2026-12-07",
@@ -1403,11 +1421,11 @@
       "source": "Nintendo US"
     },
     {
-      "id": "88a1da1a295719f3",
-      "title": "Keep your family’s experiences fun and safe with the Nintendo Switch Parental Controls app",
-      "date": "2026-12-07",
-      "url": "https://www.nintendo.com/us/whatsnew/keep-your-familys-experiences-fun-and-safe-with-the-nintendo-switch-parental-controls-app/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/keep-your-familys-experiences-fun-and-safe-with-the-nintendo-switch-parental-controls-app/2250x1266_pc2_EN",
+      "id": "cbf9886374e09f55",
+      "title": "Sound the hunting horns—Monster Hunter Wilds is approaching!",
+      "date": "2026-12-04",
+      "url": "https://www.nintendo.com/us/whatsnew/sound-the-hunting-horns-monster-hunter-wilds-is-approaching/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/sound-the-hunting-horns-monster-hunter-wilds-is-approaching/2250x1266_availablenow_6",
       "category": "نينتندو",
       "source": "Nintendo US"
     },
@@ -1421,11 +1439,11 @@
       "source": "Nintendo US"
     },
     {
-      "id": "cbf9886374e09f55",
-      "title": "Sound the hunting horns—Monster Hunter Wilds is approaching!",
-      "date": "2026-12-04",
-      "url": "https://www.nintendo.com/us/whatsnew/sound-the-hunting-horns-monster-hunter-wilds-is-approaching/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/sound-the-hunting-horns-monster-hunter-wilds-is-approaching/2250x1266_availablenow_6",
+      "id": "6edf928fd5baca9d",
+      "title": "Become a monster wrangler in DRAGON QUEST MONSTERS: The Withered World!",
+      "date": "2026-12-03",
+      "url": "https://www.nintendo.com/us/whatsnew/become-a-monster-wrangler-in-dragon-quest-monsters-the-withered-world/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/become-a-monster-wrangler-in-dragon-quest-monsters-the-withered-world/2250x1266_availablenow_7",
       "category": "نينتندو",
       "source": "Nintendo US"
     },
@@ -1436,15 +1454,6 @@
       "url": "https://www.nintendo.com/us/whatsnew/watch-the-seasons-best-compete-in-the-mario-kart-world-fall-cup-2026-tournament/",
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/watch-the-seasons-best-compete-in-the-mario-kart-world-fall-cup-2026-tournament/MKG_MKW_FallCup2026_30005_FallCup_July_1920_x_1080px",
       "category": "ألعاب",
-      "source": "Nintendo US"
-    },
-    {
-      "id": "6edf928fd5baca9d",
-      "title": "Become a monster wrangler in DRAGON QUEST MONSTERS: The Withered World!",
-      "date": "2026-12-03",
-      "url": "https://www.nintendo.com/us/whatsnew/become-a-monster-wrangler-in-dragon-quest-monsters-the-withered-world/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/become-a-monster-wrangler-in-dragon-quest-monsters-the-withered-world/2250x1266_availablenow_7",
-      "category": "نينتندو",
       "source": "Nintendo US"
     },
     {
@@ -1473,18 +1482,9 @@
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/enjoy-festive-fun-with-season-1-reloaded-in-call-of-duty-modern-warfare-4-and-warzone/COD_Season_1.5_Key_Art_1",
       "category": "نينتندو",
       "source": "Nintendo US"
-    },
-    {
-      "id": "d39d6c61f7daa2e5",
-      "title": "Gifting a Nintendo Switch 2 system? Check out these tips!",
-      "date": "2026-12-02",
-      "url": "https://www.nintendo.com/us/whatsnew/gifting-a-nintendo-switch-2-system-check-out-these-tips/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/gifting-a-nintendo-switch-2-system-check-out-these-tips/Happy-Holidays",
-      "category": "نينتندو",
-      "source": "Nintendo US"
     }
   ],
-  "newsUpdatedAt": "2026-12-24T18:56:13.761607+00:00",
+  "newsUpdatedAt": "2026-12-24T23:35:39.547229+00:00",
   "version": 1,
   "refreshErrors": [],
   "devices": [
