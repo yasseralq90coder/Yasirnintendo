@@ -1211,8 +1211,17 @@
       "verifiedAt": "2026-12-25"
     }
   ],
-  "catalogUpdatedAt": "2026-12-25T14:53:23.229433+00:00",
+  "catalogUpdatedAt": "2026-12-25T20:38:55.242848+00:00",
   "news": [
+    {
+      "id": "e3ea24da752e2442",
+      "title": "Try before you buy with these free game demos!",
+      "date": "2026-12-25",
+      "url": "https://www.nintendo.com/us/whatsnew/try-before-you-buy-with-these-free-game-demos-dec-2026/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/try-before-you-buy-with-these-free-game-demos-aug-2026/2250x1266_demos_EN",
+      "category": "ألعاب",
+      "source": "Nintendo US"
+    },
     {
       "id": "36a166996a80d433",
       "title": "Nintendo Today! app update brings new ways to categorize and follow your interests",
@@ -1232,21 +1241,21 @@
       "source": "Nintendo US"
     },
     {
-      "id": "b18307a65e39c8a6",
-      "title": "Race to the end of the year in the Mario Kart World Open Dec 2026 tournament!",
-      "date": "2026-12-23",
-      "url": "https://www.nintendo.com/us/whatsnew/race-to-the-end-of-the-year-in-the-mario-kart-world-open-dec-2026-tournament/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/race-to-the-end-of-the-year-in-the-mario-kart-world-open-dec-2026-tournament/MKG_MKW_DigitalBanners_WinterCup2027_30990_DEC_EN_1920_x_1080px",
-      "category": "ألعاب",
-      "source": "Nintendo US"
-    },
-    {
       "id": "bed8d41ee7e3fddb",
       "title": "Want to transfer your stuff to Nintendo Switch 2? Here’s how!",
       "date": "2026-12-23",
       "url": "https://www.nintendo.com/us/whatsnew/want-to-transfer-your-stuff-to-nintendo-switch-2-heres-how/",
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/want-to-transfer-your-stuff-to-nintendo-switch-2-heres-how/2250x1266_transfer_s1_s2_v4_EN",
       "category": "نينتندو",
+      "source": "Nintendo US"
+    },
+    {
+      "id": "b18307a65e39c8a6",
+      "title": "Race to the end of the year in the Mario Kart World Open Dec 2026 tournament!",
+      "date": "2026-12-23",
+      "url": "https://www.nintendo.com/us/whatsnew/race-to-the-end-of-the-year-in-the-mario-kart-world-open-dec-2026-tournament/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/race-to-the-end-of-the-year-in-the-mario-kart-world-open-dec-2026-tournament/MKG_MKW_DigitalBanners_WinterCup2027_30990_DEC_EN_1920_x_1080px",
+      "category": "ألعاب",
       "source": "Nintendo US"
     },
     {
@@ -1313,15 +1322,6 @@
       "source": "Nintendo US"
     },
     {
-      "id": "8a5d74489cc20e8f",
-      "title": "Time to put on your puzzle-solving hat! Professor Layton and the New World of Steam is out now.",
-      "date": "2026-12-14",
-      "url": "https://www.nintendo.com/us/whatsnew/time-to-put-on-your-puzzle-solving-hat-professor-layton-and-the-new-world-of-steam-is-out-now/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/time-to-put-on-your-puzzle-solving-hat-professor-layton-and-the-new-world-of-steam-is-out-now/2250x1266_availablenow",
-      "category": "نينتندو",
-      "source": "Nintendo US"
-    },
-    {
       "id": "0783cd1666b37d7f",
       "title": "New updates for the Nintendo Classics library of games!",
       "date": "2026-12-14",
@@ -1337,6 +1337,15 @@
       "url": "https://www.nintendo.com/us/whatsnew/join-the-delibird-gift-collection-event-in-pokemon-pokopia/",
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/join-the-delibird-gift-collection-event-in-pokemon-pokopia/16X9-07-PP_Dec_EN",
       "category": "ألعاب",
+      "source": "Nintendo US"
+    },
+    {
+      "id": "8a5d74489cc20e8f",
+      "title": "Time to put on your puzzle-solving hat! Professor Layton and the New World of Steam is out now.",
+      "date": "2026-12-14",
+      "url": "https://www.nintendo.com/us/whatsnew/time-to-put-on-your-puzzle-solving-hat-professor-layton-and-the-new-world-of-steam-is-out-now/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/time-to-put-on-your-puzzle-solving-hat-professor-layton-and-the-new-world-of-steam-is-out-now/2250x1266_availablenow",
+      "category": "نينتندو",
       "source": "Nintendo US"
     },
     {
@@ -1394,20 +1403,20 @@
       "source": "Nintendo US"
     },
     {
-      "id": "88a1da1a295719f3",
-      "title": "Keep your family’s experiences fun and safe with the Nintendo Switch Parental Controls app",
-      "date": "2026-12-07",
-      "url": "https://www.nintendo.com/us/whatsnew/keep-your-familys-experiences-fun-and-safe-with-the-nintendo-switch-parental-controls-app/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/keep-your-familys-experiences-fun-and-safe-with-the-nintendo-switch-parental-controls-app/2250x1266_pc2_EN",
-      "category": "نينتندو",
-      "source": "Nintendo US"
-    },
-    {
       "id": "9f48718c915cc0da",
       "title": "Listen back on 2026 with Nintendo Music",
       "date": "2026-12-07",
       "url": "https://www.nintendo.com/us/whatsnew/listen-back-on-2026-with-nintendo-music/",
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/listen-back-on-2026-with-nintendo-music/1920x1080_Web_Merch_EN",
+      "category": "نينتندو",
+      "source": "Nintendo US"
+    },
+    {
+      "id": "88a1da1a295719f3",
+      "title": "Keep your family’s experiences fun and safe with the Nintendo Switch Parental Controls app",
+      "date": "2026-12-07",
+      "url": "https://www.nintendo.com/us/whatsnew/keep-your-familys-experiences-fun-and-safe-with-the-nintendo-switch-parental-controls-app/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/keep-your-familys-experiences-fun-and-safe-with-the-nintendo-switch-parental-controls-app/2250x1266_pc2_EN",
       "category": "نينتندو",
       "source": "Nintendo US"
     },
@@ -1421,20 +1430,20 @@
       "source": "Nintendo US"
     },
     {
-      "id": "cbf9886374e09f55",
-      "title": "Sound the hunting horns—Monster Hunter Wilds is approaching!",
-      "date": "2026-12-04",
-      "url": "https://www.nintendo.com/us/whatsnew/sound-the-hunting-horns-monster-hunter-wilds-is-approaching/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/sound-the-hunting-horns-monster-hunter-wilds-is-approaching/2250x1266_availablenow_6",
-      "category": "نينتندو",
-      "source": "Nintendo US"
-    },
-    {
       "id": "e0593559f5547ee5",
       "title": "Discover new ways to play with your photos in Pictonico!",
       "date": "2026-12-04",
       "url": "https://www.nintendo.com/us/whatsnew/mobile-news-discover-new-ways-to-play-with-your-photos-in-pictonico/",
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/get-silly-with-your-photos-in-pictonico-coming-soon/Snapshot_N.com_Hero_-_Announce",
+      "category": "نينتندو",
+      "source": "Nintendo US"
+    },
+    {
+      "id": "cbf9886374e09f55",
+      "title": "Sound the hunting horns—Monster Hunter Wilds is approaching!",
+      "date": "2026-12-04",
+      "url": "https://www.nintendo.com/us/whatsnew/sound-the-hunting-horns-monster-hunter-wilds-is-approaching/",
+      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/sound-the-hunting-horns-monster-hunter-wilds-is-approaching/2250x1266_availablenow_6",
       "category": "نينتندو",
       "source": "Nintendo US"
     },
@@ -1473,18 +1482,9 @@
       "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/level-up-your-gaming-with-these-upgrade-packs-for-nintendo-switch-2/2250x1266_upgrades_EN",
       "category": "نينتندو",
       "source": "Nintendo US"
-    },
-    {
-      "id": "a0a5c3e481f390e9",
-      "title": "Enjoy festive fun with Season 1 Reloaded in Call of Duty: Modern Warfare 4 and Warzone",
-      "date": "2026-12-02",
-      "url": "https://www.nintendo.com/us/whatsnew/enjoy-festive-fun-with-season-1-reloaded-in-call-of-duty-modern-warfare-4-and-warzone/",
-      "cover": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/enjoy-festive-fun-with-season-1-reloaded-in-call-of-duty-modern-warfare-4-and-warzone/COD_Season_1.5_Key_Art_1",
-      "category": "نينتندو",
-      "source": "Nintendo US"
     }
   ],
-  "newsUpdatedAt": "2026-12-25T14:53:23.351704+00:00",
+  "newsUpdatedAt": "2026-12-25T20:38:55.348951+00:00",
   "version": 1,
   "refreshErrors": [],
   "devices": [
